@@ -18,3 +18,11 @@ Join the [support discord](https://discord.gg/e2XwPNTBBr) and visit the `#py-sup
 This library was originally based off of the
 [TikTok-Live-Connector](https://github.com/zerodytrash/TikTok-Live-Connector)
 by [@zerodytrash](https://github.com/zerodytrash/), but has since taken on its own identity as it has added more features & changed much of its core functionality.
+
+## Other Languages
+
+TikTok LIVE is availible in several alternative languages with only slight differences between the versions:
+
+- **Node.JS:** https://github.com/zerodytrash/TikTok-Live-Connector
+- **Go:** https://github.com/Davincible/gotiktoklive
+- **C#/Unity:** https://github.com/frankvHoof93/TikTokLiveSharp
