@@ -4,7 +4,7 @@
 
 Welcome to the TikTokLive wiki!
 
-## Two-Byte Summary
+## Byte-Sized Summary
 
 A python library to receive and decode livestream events such as comments and gifts in real-time from TikTok's LIVE service by connecting to TikTok's internal Webcast service. This library includes a wrapper that
 connects to the Webcast service using only a user's `unique_id` and allows you to join your livestream as well as that of other streamers. No credentials are required to use TikTokLive.
