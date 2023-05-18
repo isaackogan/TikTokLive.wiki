@@ -33,7 +33,17 @@ The end-result is that TikTokLive and its sister libraries use this API to do th
 
 ### Reality
 
-All TikTok LIVE libraries currently support the use of **your own** signature server. This means you can use the open source tool but connect it to YOUR OWN signature generation API- the best of both worlds!
+All TikTok LIVE libraries currently support the use of **your own** signature server. This means you can use the open source tool but connect it to YOUR OWN signature generation API. Anyone can do this.
 
 Companies basing themselves off of this library are heavily recommended to rely on their own signature generation. Reverse-engineering the signatures necessary is not a very difficult task if a company simply pays a professional of money to do it. 
+
+## Why is the Sign Server Closed Source?
+
+The reason we don't just give people the ability to run our sign server is that it generates tokens to TikTok's website to make requests (like making the request to get you the websocket URL). 
+
+The nature of being able to do this means people can choose to spam TikTok with a massive number of requests and not get any sort of captchas. If people knew our method, they could scrape *any* part of TikTok, not just the LIVE side. TikTok used to block this library because we gave out tokens like that. In the interest of this library running *forever*, we don't give out tokens anymore, only the websocket URL. 
+
+This means we need the sign API to do all the token stuff behind the scenes so that there are no issues with us getting blocked. Obviously, we can't give out the code to do this, or TikTok will be forced to block it.
+
+Since adopting this method, TikTok have not attempted to block our library since early 2022. When they were fully against it, they did so at one point twice per week.
 
