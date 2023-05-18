@@ -17,3 +17,16 @@ This means we need the sign API to do all the token stuff behind the scenes so t
 Since adopting this method, TikTok have not attempted to block our library since early 2022. When they were fully against it, they did so at one point twice per week.
 
 The sign server **will never** be open source. If you want full control over signature and WebSocket generation, this is totally valid, and you should 100% make your own.
+
+## What rate limits exist?
+
+To prevent spam, a **dynamically calculated** rate limit is in place. If you exceed the limit, you will receive an error code 429 from the API, and within TikTokLive, a `SignatureRateLimitReachedException`. Fairly clearly named, it means you are requesting the API too much.
+
+## Can I increase my rate limit?
+
+The short answer is no. The long answer is people have asked many times for paid increased rate limits. I am hesitant of this because it turns the library into, at least partially, a business. If you look at it from a business perspective, this tool is too niche to justify the time it would take to manage a service for increased rate limits. I do work on this library for free and for fun, and once it becomes a job, it needs to be worth the economic cost.
+
+## Will an increased rate limit be sold in the future?
+
+Maybe. No promises either way, it really is a factor of can I possibly find the time to do something like that. 
+
