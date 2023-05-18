@@ -1,1 +1,1 @@
-Credit to Zerody for reverse-engineering the signature method.
+Credit to Zerody for reverse-engineering the signature method, the very first Protobuf definitions, and most of the signature server.
