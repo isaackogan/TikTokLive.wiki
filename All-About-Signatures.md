@@ -31,7 +31,7 @@ The end-result is that TikTokLive and its sister libraries use this API to do th
 2. We are now responsible for making sure this API runs 24/7, which is incredibly difficult given we have lives
 3. We become arbiters of what is and is not acceptable use of our library, which is a difficult position to be in
 
-### The Key Takeaway
+### The Takeaway
 
 Hosting the sign server is done for free. It costs us money and time. It sucks that it can't be open source, but it has to be.
 
