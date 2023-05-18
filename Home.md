@@ -7,12 +7,6 @@
 TikTokLive is a python library to receive and decode livestream events such as comments and gifts in real-time from TikTok's LIVE service by connecting to TikTok's internal Webcast API. This library includes a wrapper that
 connects to the Webcast service using only a user's `unique_id` and allows you to join your livestream as well as that of other streamers. No credentials are required to use TikTokLive.
 
-## Discord Community
-
-[![Support Server](https://img.shields.io/discord/977648006063091742.svg?color=7289da&logo=discord&style=flat-square)](https://discord.gg/e2XwPNTBBr)
-
-Join the [support discord](https://discord.gg/e2XwPNTBBr) and visit the `#py-support` channel for questions, contributions and ideas. Feel free to make pull requests with missing/new features, fixes, etc.
-
 ## Origins
 
 This library was originally based off of the
@@ -26,3 +20,9 @@ TikTok LIVE is available in several alternative languages with only slight diffe
 - **Node.JS:** https://github.com/zerodytrash/TikTok-Live-Connector
 - **Go:** https://github.com/Davincible/gotiktoklive
 - **C#/Unity:** https://github.com/frankvHoof93/TikTokLiveSharp
+
+## Discord Community
+
+[![Support Server](https://img.shields.io/discord/977648006063091742.svg?color=7289da&logo=discord&style=flat-square)](https://discord.gg/e2XwPNTBBr)
+
+Join the [support discord](https://discord.gg/e2XwPNTBBr) and visit the `#py-support` channel for questions, contributions and ideas. Feel free to make pull requests with missing/new features, fixes, etc.
