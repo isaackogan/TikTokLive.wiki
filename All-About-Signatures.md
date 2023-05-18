@@ -31,6 +31,6 @@ __Drawbacks__
 * We are now responsible for making sure this API runs 24/7, which is incredibly difficult given we have lives
 * We become arbiters of what is and is not acceptable use of our library, which is a difficult position to be in
 
-__Reality__
+_Reality_
 
 As of now, **all** libraries support the use of **your own** signature server. Companies basing themselves off of this library are heavily recommended to rely on their own signature generation. Reverse-engineering the signatures necessary is not a very difficult task if a company simply pays a professional of money to do it. 
