@@ -16,7 +16,7 @@ Connecting to this server allows us to receive information (Comments, Gifts, etc
 
 The `tiktok.eulerstream.com` FQDN hosts the RESTful API responsible for generating signatures, making the initial request to TikTok, and returning the WebSocket URL needed to connect. 
 
-The end-result is that TikTokLive and its sister libraries use this API to do the token/signature generation **for** them, so that they do not have to. This has several benefits and drawbacks:
+The end-result is that TikTokLive and its sister libraries use this API to do the token/signature generation **for** them, so that they do not have to. Credit to Zerody for reverse-engineering the method to do this. This has several benefits and drawbacks:
 
 ### Benefits
 
