@@ -37,4 +37,4 @@ All TikTok LIVE libraries currently support the use of **your own** signature se
 
 Companies basing themselves off of this library are heavily recommended to rely on their own signature generation. Reverse-engineering the signatures necessary is not a very difficult task if a company simply pays a professional of money to do it. 
 
-For more information about the sign server, visit [].
+For more information about the sign server, visit https://github.com/isaackogan/TikTokLive/wiki/Signature-Server.
