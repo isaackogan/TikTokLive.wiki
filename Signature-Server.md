@@ -1,4 +1,4 @@
-## Why is the Sign Server Closed Source?
+## Why is the sign server closed source?
 
 The reason we don't just give people the ability to run our sign server is that it generates tokens to TikTok's website to make requests (like making the request to get you the WebSocket URL). The nature of being able to do this means people can choose to spam TikTok with a massive number of requests and not get any sort of captchas. 
 
