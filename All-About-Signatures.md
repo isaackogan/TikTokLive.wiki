@@ -18,19 +18,19 @@ The `tiktok.eulerstream.com` FQDN hosts the RESTful API responsible for generati
 
 The end-result is that TikTokLive and its sister libraries use this API to do the token/signature generation **for** them, so that they do not have to. This has several benefits and drawbacks:
 
-__Benefits__
+### Benefits
 
-* If TikTok make a change that breaks signature generation, no library update is needed by you, we just fix the API
-* TikTok do not have a 100% knowledge of how we do things, so if they wanted to block us, it would be harder (NOTE: As of 2023 TikTok are no longer attempting to block the library)
-* Because the generation is private, our library does not put TikTok at risk of mass data harvesting. If the signature generation was in the library it could be repurposed for any part of the TikTok site and be used maliciously
-* We limit abuse of the library. For example, if someone tries to view-bot a stream using it, we simply block their proxies. Doing this means that TikTok don't have to block us to prevent spam anymore. We have effectively gotten rid of any pressure to stop the library because it is almost entirely used by creators to produce livestream tools.
+1. If TikTok make a change that breaks signature generation, no library update is needed by you, we just fix the API
+2. TikTok do not have a 100% knowledge of how we do things, so if they wanted to block us, it would be harder (NOTE: As of 2023 TikTok are no longer attempting to block the library)
+3. Because the generation is private, our library does not put TikTok at risk of mass data harvesting. If the signature generation was in the library it could be repurposed for any part of the TikTok site and be used maliciously
+4. We limit abuse of the library. For example, if someone tries to view-bot a stream using it, we simply block their proxies. Doing this means that TikTok don't have to block us to prevent spam anymore. We have effectively gotten rid of any pressure to stop the library because it is almost entirely used by creators to produce livestream tools.
 
-__Drawbacks__
+### Drawbacks
 
-* This is an open source library. As such, having a core component not being open source is dubious
-* We are now responsible for making sure this API runs 24/7, which is incredibly difficult given we have lives
-* We become arbiters of what is and is not acceptable use of our library, which is a difficult position to be in
+1. This is an open source library. As such, having a core component not being open source is dubious
+2. We are now responsible for making sure this API runs 24/7, which is incredibly difficult given we have lives
+3. We become arbiters of what is and is not acceptable use of our library, which is a difficult position to be in
 
-_Reality_
+### Reality
 
 As of now, **all** libraries support the use of **your own** signature server. Companies basing themselves off of this library are heavily recommended to rely on their own signature generation. Reverse-engineering the signatures necessary is not a very difficult task if a company simply pays a professional of money to do it. 
