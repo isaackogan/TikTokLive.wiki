@@ -18,6 +18,17 @@ The `tiktok.eulerstream.com` FQDN hosts the RESTful API responsible for generati
 
 The end-result is that TikTokLive and its sister libraries use this API to do the token/signature generation **for** them, so that they do not have to. This has several benefits and drawbacks:
 
-* If TikTok make a change that breaks the scraping/signature part of the library, you don't need to update your version, we only need to update our own code
-* TikTok do not have a 100% knowledge of how we do things, and as such, have a harder time blocking the library (if they chose to, which they are choosing not to)
-* 
+__Benefits__
+
+* If TikTok make a change that breaks signature generation, no library update is needed by you, we just fix the API
+* TikTok do not have a 100% knowledge of how we do things, so if they wanted to block us, it would be harder (NOTE: As of 2023 TikTok are no longer attempting to block the library)
+* Because the generation is private, our library does not put TikTok at risk of mass data harvesting. If the signature generation was in the library it could be repurposed for any part of the TikTok site and be used maliciously
+* We limit abuse of the library. If someone tries to view-bot using it, we simply block their proxies. Doing this means that TikTok don't have to block us to prevent spam anymore. We do it for them, and if someone wants to view-bot, they have to reverse engineer their own signatures. That means there is no **pressure** on TikTok to stop us from operating. 
+
+__Drawbacks__
+
+* This is an open source library. As such, having a core component not being open source is dubious
+* We are now responsible for making sure this API runs 24/7, which is incredibly difficult given we have lives
+* We become arbiters of what is and is not acceptable use of our library, which is a difficult position to be in
+
+
