@@ -14,8 +14,10 @@ Connecting to this server allows us to receive information (Comments, Gifts, etc
 
 ## What is "tiktok.eulerstream.com" (Formerly tiktok.isaackogan.com)?
 
-The `tiktok.eulerstream.com` domain is the RESTful API responsible for generating signatures, making the initial request to TikTok, and returning the WebSocket url necessary to connect to TikTok. We handle the signatures for you, scrape the site for you, and only return the necessary WebSocket url. 
+The `tiktok.eulerstream.com` FQDN hosts the RESTful API responsible for generating signatures, making the initial request to TikTok, and returning the WebSocket URL needed to connect. 
 
-## How do we produce signatures?
+The end-result is that TikTokLive and its sister libraries use this API to do the token/signature generation **for** them, so that they do not have to. This has several benefits and drawbacks:
 
-
+* If TikTok make a change that breaks the scraping/signature part of the library, you don't need to update your version, we only need to update our own code
+* TikTok do not have a 100% knowledge of how we do things, and as such, have a harder time blocking the library (if they chose to, which they are choosing not to)
+* 
