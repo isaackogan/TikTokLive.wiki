@@ -23,7 +23,7 @@ __Benefits__
 * If TikTok make a change that breaks signature generation, no library update is needed by you, we just fix the API
 * TikTok do not have a 100% knowledge of how we do things, so if they wanted to block us, it would be harder (NOTE: As of 2023 TikTok are no longer attempting to block the library)
 * Because the generation is private, our library does not put TikTok at risk of mass data harvesting. If the signature generation was in the library it could be repurposed for any part of the TikTok site and be used maliciously
-* We limit abuse of the library. If someone tries to view-bot using it, we simply block their proxies. Doing this means that TikTok don't have to block us to prevent spam anymore. We do it for them, and if someone wants to view-bot, they have to reverse engineer their own signatures. That means there is no **pressure** on TikTok to stop us from operating. 
+* We limit abuse of the library. For example, if someone tries to view-bot a stream using it, we simply block their proxies. Doing this means that TikTok don't have to block us to prevent spam anymore. We do it for them, and if someone wants to view-bot, they have to reverse engineer their own signatures. That means there is no **pressure** on TikTok to stop us from operating. 
 
 __Drawbacks__
 
