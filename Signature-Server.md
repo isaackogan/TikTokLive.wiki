@@ -4,7 +4,7 @@
 
 The sign server is the RESTful API responsible for generating the WebSocket URL needed for TikTokLive and its sister libraries to connect to livestream rooms and read events.
 
-For more information on signing, visit: 
+For more information on signatures and why they're needed, visit: https://github.com/isaackogan/TikTokLive/wiki/All-About-Signatures
 
 ## Why is the sign server closed source?
 
