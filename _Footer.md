@@ -1,0 +1,1 @@
+Credit to Zerody for reverse-engineering the signature method.
