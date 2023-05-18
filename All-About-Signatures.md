@@ -35,6 +35,6 @@ The end-result is that TikTokLive and its sister libraries use this API to do th
 
 All TikTok LIVE libraries currently support the use of **your own** signature server. This means you can use the open source tool but connect it to YOUR OWN signature generation API. Anyone can do this.
 
-Companies basing themselves off of this library are heavily recommended to rely on their own signature generation. Reverse-engineering the signatures necessary is not a very difficult task if a company simply pays a professional of money to do it. 
+Companies basing themselves off of this library are heavily recommended to rely on their own signature generation. Reverse-engineering the signatures necessary is not hard and companies can hire individuals on Upwork to do it for cheap.
 
 For more information about the sign server, visit https://github.com/isaackogan/TikTokLive/wiki/Signature-Server.
