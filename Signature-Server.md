@@ -26,6 +26,8 @@ To prevent spam, a **dynamically calculated** rate limit is in place. If you exc
 
 The short answer is no. The long answer is people have asked many times for paid increased rate limits. I am hesitant of this because it turns the library into, at least partially, a business. If you look at it from a business perspective, this tool is too niche to justify the time it would take to manage a service for increased rate limits. I do work on this library for free and for fun, and once it becomes a job, it needs to be worth the economic cost.
 
+This does not mean developers of the **other** TikTok LIVE libraries feel the same way. They may very well work to make this a reality. If there is momentum and I am not alone, I will help.
+
 ## Will an increased rate limit be sold in the future?
 
 Maybe. No promises either way, it really is a factor of can I possibly find the time to do something like that. 
