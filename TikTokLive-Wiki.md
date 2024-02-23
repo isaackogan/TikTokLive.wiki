@@ -31,4 +31,6 @@ TikTokLive is available in several alternate programming languages:
 
 [![Support Server](https://img.shields.io/discord/977648006063091742.svg?color=7289da&logo=discord&style=flat-square)](https://discord.gg/e2XwPNTBBr)
 
-Join the [support discord](https://discord.gg/e2XwPNTBBr) and visit the `#py-support` channel for questions, contributions and ideas. Feel free to make pull requests with missing/new features, fixes, etc.
+Join the [TikTokLive discord](https://discord.gg/e2XwPNTBBr) and visit
+the [`#py-support`](https://discord.gg/uja6SajDxd)
+channel for questions, contributions and ideas.
