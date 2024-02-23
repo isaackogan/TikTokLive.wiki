@@ -19,7 +19,7 @@ by [@zerodytrash](https://github.com/zerodytrash/), but has since taken on its o
 
 ## Other Languages
 
-TikTok LIVE is available in several alternate programming languages:
+TikTokLive is available in several alternate programming languages:
 
 - **Node.JS:** [https://github.com/zerodytrash/TikTok-Live-Connector](https://github.com/zerodytrash/TikTok-Live-Connector)
 - **Java:** [https://github.com/jwdeveloper/TikTok-Live-Java](https://github.com/jwdeveloper/TikTok-Live-Java)
