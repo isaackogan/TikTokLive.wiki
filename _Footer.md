@@ -1,1 +1,1 @@
-Credit to Zerody for reverse-engineering the signature method, the very first Protobuf definitions, and his contributions to the signature server.
+Visit the full library documentation at https://isaackogan.github.io/TikTokLive/
