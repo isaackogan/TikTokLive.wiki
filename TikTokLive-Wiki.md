@@ -19,11 +19,13 @@ by [@zerodytrash](https://github.com/zerodytrash/), but has since taken on its o
 
 ## Other Languages
 
-TikTok LIVE is available in several alternative languages with only slight differences between the versions:
+TikTok LIVE is available in several alternate programming languages:
 
-- **Node.JS:** https://github.com/zerodytrash/TikTok-Live-Connector
-- **Go:** https://github.com/Davincible/gotiktoklive
-- **C#/Unity:** https://github.com/frankvHoof93/TikTokLiveSharp
+- **Node.JS:** [https://github.com/zerodytrash/TikTok-Live-Connector](https://github.com/zerodytrash/TikTok-Live-Connector)
+- **Java:** [https://github.com/jwdeveloper/TikTok-Live-Java](https://github.com/jwdeveloper/TikTok-Live-Java)
+- **C#/Unity:** [https://github.com/frankvHoof93/TikTokLiveSharp](https://github.com/frankvHoof93/TikTokLiveSharp)
+- **Go:** [https://github.com/Davincible/gotiktoklive](https://github.com/Davincible/gotiktoklive)
+- **Rust:** [https://github.com/jwdeveloper/TikTokLiveRust](https://github.com/jwdeveloper/TikTokLiveRust)
 
 ## Discord Community
 
