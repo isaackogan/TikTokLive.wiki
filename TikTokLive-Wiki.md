@@ -1,6 +1,12 @@
 
 ![239042593-f52bdeed-4cb6-4e1c-b68a-bf43e151b4be](https://github.com/isaackogan/TikTokLive/assets/65869106/54a74c46-c320-4825-ac45-5b6af34f970f)
 
+![Connections](https://tiktok.eulerstream.com/analytics/pips/1)
+![Downloads](https://pepy.tech/badge/tiktoklive)
+![Stars](https://img.shields.io/github/stars/isaackogan/TikTokLive?style=flat&color=0274b5)
+![Forks](https://img.shields.io/github/forks/isaackogan/TikTokLive?style=flat&color=0274b5)
+![Issues](https://img.shields.io/github/issues/isaackogan/TikTokLive)
+
 ## Byte-Sized Summary
 
 TikTokLive is a python library to receive and decode livestream events such as comments and gifts in real-time from TikTok's LIVE service by connecting to TikTok's internal Webcast API. This library includes a wrapper that
