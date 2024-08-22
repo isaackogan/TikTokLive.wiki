@@ -1,1 +1,0 @@
-Sign API keys are not offered at this time.
